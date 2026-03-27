@@ -1,0 +1,4 @@
+Drop your logo PNG here and name it: logo.png
+
+The Hero component will automatically pick it up.
+Recommended: transparent background PNG, at least 500x500px.
